@@ -102,6 +102,13 @@
 ],
     "projects": [
       {
+        "title": "Website for Animals",
+        "description": "A website for animal lovers built with HTML, CSS, and JS.",
+        "live": "https://khushi25sharma.github.io/WebsiteForAnimals/",
+        "repo": "https://github.com/Khushi25sharma/WebsiteForAnimals",
+        "image": "img/animalCareWebsiteScreenshot.png"
+      },
+      {
         "title": "Web Dashboard",
         "description": "A modern responsive web dashboard built with HTML, CSS, and JS.",
         "live": "https://khushi25sharma.github.io/web-dashboard/",
@@ -114,13 +121,6 @@
         "live": "https://khushi25sharma.github.io/minesweeper_game/",
         "repo": "https://github.com/Khushi25sharma/minesweeper_game",
         "image": "img/MinesweepweGameScreenshot.png"
-      },
-      {
-        "title": "Website for Animals",
-        "description": "A website for animal lovers built with HTML, CSS, and JS.",
-        "live": "https://khushi25sharma.github.io/WebsiteForAnimals/",
-        "repo": "https://github.com/Khushi25sharma/WebsiteForAnimals",
-        "image": "img/animalCareWebsiteScreenshot.png"
       },
       {
         "title": "WhatsApp Automated Messenger",
@@ -145,6 +145,13 @@
         "image": "img/Screenshot 2025-09-12 013221.png"
       },
       {
+        "title": "Two User Authentication Dashboard",
+        "description": "Dashboard project implementing two types of user authentication.",
+        "live": "https://drive.google.com/file/d/175Qy1GX8pFKcHNEFrz5aptiRvWJ1lWyg/view?usp=sharing",
+        "repo": "#",
+        "image": "img/secureUserLoginSs.png"
+      },
+      {
         "title": "Log Viewer & API Monitoring Dashboard",
         "description": "A full-stack dashboard integrating real-time log viewing and API monitoring, built during internship at 3ilogics. It featured React + Tailwind on the frontend and Node.js/Express with WebSockets on the backend.",
         "live": "#",
@@ -166,13 +173,6 @@
         "live": "#",
         "repo": "#",
         "image": "img/biotechimg.png"
-      },
-      {
-        "title": "Two User Authentication Dashboard",
-        "description": "Dashboard project implementing two types of user authentication.",
-        "live": "https://drive.google.com/file/d/175Qy1GX8pFKcHNEFrz5aptiRvWJ1lWyg/view?usp=sharing",
-        "repo": "#",
-        "image": "img/secureUserLoginSs.png"
       },
       {
         "title": "Library Management Project",
