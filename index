@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Khushi Sharma — Portfolio</title>
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-black text-gray-200 font-['Inter']">
+
+  <!-- Progress bar -->
+  <div id="scrollProgress" class="fixed top-0 left-0 h-1 z-50 w-0"></div>
+
+  <!-- NAV -->
+  <nav id="navbar" class="fixed w-full z-40 top-0 left-0 backdrop-blur-md bg-black/40">
+    <div class="max-w-6xl mx-auto flex items-center justify-between px-6 py-4">
+      <a href="#hero" class="text-lg font-bold metallic-text">Khushi Sharma</a>
+      <div class="flex items-center gap-6 text-sm">
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#certifications" class="hover:text-cyan-400">Certifications</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <button id="themeToggle" class="ml-4 p-2 rounded-md metal-card">🌓</button>
+      </div>
+    </div>
+    <!-- <div id="progressBar" class="h-1 bg-cyan-400"></div> -->
+  </nav>
+
+  <!-- HERO -->
+  <header id="hero" class="min-h-screen flex items-center justify-center relative overflow-hidden">
+    <!-- Parallax layers -->
+    <div id="parallaxLayer_far" class="parallax-layer"></div>
+    <div id="parallaxLayer_mid" class="parallax-layer"></div>
+    <div id="parallaxLayer_front" class="parallax-layer"></div>
+
+    <div class="relative z-10 max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+      <!-- Left -->
+      <div>
+        <h1 id="heroName" class="text-5xl sm:text-6xl font-extrabold metallic-shine"></h1>
+        <p id="heroRole" class="mt-4 text-lg opacity-80"></p>
+        <div class="mt-6 flex flex-wrap gap-4">
+          <a id="ctaResume" class="cta-btn">View Resume</a>
+          <a id="ctaGit" class="cta-btn">GitHub</a>
+          <a id="ctaCert" class="cta-btn">Certificates</a>
+        </div>
+      </div>
+      <!-- Right -->
+      <div class="flex justify-center">
+        <div class="relative tilt rounded-full overflow-hidden w-64 h-64 metal-card shadow-lg">
+          <img id="profileImage" src="" alt="Profile" class="w-full h-full object-cover"/>
+          <div class="metal-shine absolute inset-0 pointer-events-none"></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- SKILLS -->
+  <section id="skills" class="py-20">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="section-title">Skills</h2>
+      <div id="skillsGrid" class="mt-12 grid grid-cols-1 md:grid-cols-2 gap-8"></div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="py-20 bg-black/40">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="section-title">Experience</h2>
+      <div id="experienceList" class="mt-10 space-y-6"></div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="py-20">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="section-title">Projects</h2>
+      <div class="mt-6 flex gap-3 flex-wrap">
+        <button data-filter="all" class="filterBtn px-3 py-1 metal-card">All</button>
+        <button data-filter="Hackathon Project" class="filterBtn px-3 py-1 metal-card">Hackathon</button>
+        <button data-filter="internship" class="filterBtn px-3 py-1 metal-card">Internship</button>
+        <button data-filter="personal" class="filterBtn px-3 py-1 metal-card">Personal</button>
+      </div>
+      <div id="projectsGrid" class="mt-10 grid grid-cols-1 md:grid-cols-3 gap-6"></div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education" class="py-20 bg-black/40">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="section-title">Education</h2>
+      <div id="educationList" class="mt-10 space-y-6"></div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section id="certifications" class="py-20">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="section-title">Certifications</h2>
+      <div id="certGrid" class="mt-10 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6"></div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="py-20 bg-black/40">
+    <div class="max-w-3xl mx-auto px-6">
+      <h2 class="section-title">Contact</h2>
+      <form id="contactForm" class="mt-10 grid grid-cols-1 gap-4 metal-card p-6 rounded-2xl">
+        <input name="name" placeholder="Your name" class="metal-input"/>
+        <input name="email" type="email" placeholder="Your email" class="metal-input"/>
+        <textarea name="message" rows="5" placeholder="Message" class="metal-input"></textarea>
+        <button type="submit" class="cta-btn mt-4">Send</button>
+        <div class="flex gap-4 mt-6" id="contactSocial"></div>
+      </form>
+    </div>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>

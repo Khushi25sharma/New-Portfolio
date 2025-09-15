@@ -1,0 +1,295 @@
+{
+    "personal_info": {
+      "name": "Khushi Sharma",
+      "role": "AI & ML Engineer | Web Developer",
+      "github": "https://github.com/Khushi25sharma",
+      "portfolio": "https://khushi25sharma.github.io/New-Portfolio/",
+      "certificates_folder": "https://drive.google.com/drive/folders/1GEOIwp1W6yoDgVnf73zpuw_Lo5Ck-nnz?usp=sharing",
+      "resume": "img/Resume.pdf",
+      "profile_image": "img/docblazer.jpg"
+    },
+    "skills": {
+      "programming_languages": [
+        { "name": "JavaScript", "level": 90 },
+        { "name": "C++", "level": 80 },
+        { "name": "Python (Basic)", "level": 65 }
+      ],
+      "web_development": [
+        { "name": "HTML5", "level": 95 },
+        { "name": "CSS3", "level": 90 },
+        { "name": "Bootstrap", "level": 85 },
+        { "name": "Tailwind CSS", "level": 85 },
+        { "name": "React.js", "level": 70 },
+        { "name": "Node.js", "level": 70 },
+        { "name": "Express.js", "level": 70 }
+      ],
+      "databases": [
+        { "name": "MySQL", "level": 65 }
+      ],
+      "tools_platforms": [
+        { "name": "Git", "level": 85 },
+        { "name": "GitHub", "level": 90 },
+        { "name": "VS Code", "level": 95 },
+        { "name": "WebSockets", "level": 70 },
+        { "name": "PowerBI", "level": 80 }
+      ],
+      "concepts": [
+        { "name": "Authentication & Authorization", "level": 80 },
+        { "name": "CRUD Operations", "level": 75 },
+        { "name": "API Integration", "level": 80 },
+        { "name": "Responsive Design", "level": 90 },
+        { "name": "Automation & Scheduling", "level": 75 }
+      ]
+    },
+    "work_experience": [
+      {
+        "company": "The Auto Alliance",
+        "role": "Software Developer (Project-based)",
+        "duration": "2024",
+        "project": {
+          "title": "WhatsApp Automated Messenger",
+          "description": "Developed an automated WhatsApp messaging system using Python and Selenium with scheduling, contact filtering, and template-based messaging.",
+          "tech_stack": ["Python", "Selenium", "Automation"],
+          "impact": "Helped automate customer communication and reduce manual efforts."
+        }
+      },
+      {
+        "company": "3ilogics",
+        "role": "Software Intern",
+        "duration": "2024",
+        "project": {
+          "title": "Log Viewer & API Monitoring Dashboard",
+          "description": "Developed a full-stack dashboard integrating real-time log viewing and API monitoring services. The project combined a React + Tailwind frontend with a Node.js/Express backend and WebSockets for live streaming of log data and API performance metrics.",
+          "tech_stack": ["React.js", "Tailwind CSS", "Node.js", "Express.js", "WebSockets"],
+          "impact": "Enabled real-time monitoring of logs and APIs, improved debugging efficiency, and provided actionable insights through an interactive web dashboard."
+        }
+      }
+    ],
+    "training_internship": [
+  {
+    "organization": "Learn & Build",
+    "role": "Trainee Intern",
+    "duration": "2023",
+    "project": {
+      "title": "PowerBI Data Visualization Project",
+      "description": "Worked on real-time dashboards and data visualization using PowerBI.",
+      "impact": "Developed analytical skills in business intelligence and reporting.",
+      "certificate": "Attached in certificates folder"
+    }
+  },
+  {
+    "organization": "Azure Skynet Solutions Pvt. Ltd. (Cosmic Skills)",
+    "role": "Intern",
+    "duration": "15 Jun 2023 – 29 Jul 2023",
+    "project": {
+      "title": "Big Data with Hadoop Internship",
+      "description": "Worked on distributed data processing and big data analytics using Hadoop ecosystem tools. Learned HDFS, MapReduce, and Hive for handling large-scale datasets.",
+      "impact": "Gained practical exposure in big data workflows and cloud-based data management, strengthening analytical and scalable data processing skills.",
+      "certificate": "https://drive.google.com/your-hadoop-certificate-link"
+    }
+  },
+  {
+    "organization": "Government Women Engineering College, Ajmer",
+    "role": "Trainee",
+    "duration": "10 Aug 2022 – 24 Aug 2022",
+    "project": {
+      "title": "Soft Skills Training Program",
+      "description": "Completed a soft skills development training program focused on communication, teamwork, time management, and professional readiness.",
+      "impact": "Enhanced interpersonal, communication, and workplace readiness skills, complementing technical expertise with strong professional behavior.",
+      "certificate": "https://drive.google.com/your-softskills-certificate-link"
+    }
+  }
+],
+    "projects": [
+      {
+        "title": "Web Dashboard",
+        "description": "A modern responsive web dashboard built with HTML, CSS, and JS.",
+        "live": "https://khushi25sharma.github.io/web-dashboard/",
+        "repo": "https://github.com/Khushi25sharma/web-dashboard",
+        "image": "img/Dashboard_screenshot.png"
+      },
+      {
+        "title": "Minesweeper Game",
+        "description": "Interactive Minesweeper game built with JavaScript.",
+        "live": "https://khushi25sharma.github.io/minesweeper_game/",
+        "repo": "https://github.com/Khushi25sharma/minesweeper_game",
+        "image": "img/MinesweepweGameScreenshot.png"
+      },
+      {
+        "title": "Website for Animals",
+        "description": "A website for animal lovers built with HTML, CSS, and JS.",
+        "live": "https://khushi25sharma.github.io/WebsiteForAnimals/",
+        "repo": "https://github.com/Khushi25sharma/WebsiteForAnimals",
+        "image": "img/animalCareWebsiteScreenshot.png"
+      },
+      {
+        "title": "WhatsApp Automated Messenger",
+        "description": "An automated messaging system built using Python and Selenium with scheduling, contact filtering, and template-based messaging. Developed as a company project for Auto Alliance.",
+        "live": "#",
+        "repo": "#",
+        "tech_stack": ["Python", "Selenium", "Automation"],
+        "company": "The Auto Alliance"
+      },
+      {
+        "title": "Ludo Game",
+        "description": "Frontend Ludo game built with HTML, CSS, and JavaScript.",
+        "live": "https://khushi25sharma.github.io/ludo/",
+        "repo": "https://github.com/Khushi25sharma/ludo",
+        "image": "img/Screenshot 2025-09-12 013640.png"
+      },
+      {
+        "title": "Cosmetics Frontend Website",
+        "description": "A frontend website for a cosmetics brand built with HTML, CSS, and JS.",
+        "live": "https://khushi25sharma.github.io/Frontend-E-Commerce-Website-for-Cosmetics/",
+        "repo": "https://github.com/Khushi25sharma/Frontend-E-Commerce-Website-for-Cosmetics",
+        "image": "img/Screenshot 2025-09-12 013221.png"
+      },
+      {
+        "title": "Log Viewer & API Monitoring Dashboard",
+        "description": "A full-stack dashboard integrating real-time log viewing and API monitoring, built during internship at 3ilogics. It featured React + Tailwind on the frontend and Node.js/Express with WebSockets on the backend.",
+        "live": "#",
+        "repo": "#",
+        "tech_stack": ["React.js", "Tailwind CSS", "Node.js", "Express.js", "WebSockets"],
+        "company": "3ilogics"
+      },
+      {
+        "title": "Resume Builder (Hackathon Project)",
+        "description": "Developed during Hackoverflow at Prometeo 2023 (IIT Jodhpur + NVIDIA + iStart). A Resume Builder web app designed to generate structured resumes dynamically with user input, focusing on simplicity and automation.",
+        "live": "#",
+        "repo": "#",
+        "tech_stack": ["HTML", "CSS", "JavaScript"],
+        "category": "Hackathon Project"
+      },
+      {
+        "title": "Biotech Restyling Project",
+        "description": "Redesign and restyling of a biotech website for better UI/UX.",
+        "live": "#",
+        "repo": "#",
+        "image": "img/biotechimg.png"
+      },
+      {
+        "title": "Two User Authentication Dashboard",
+        "description": "Dashboard project implementing two types of user authentication.",
+        "live": "https://drive.google.com/file/d/175Qy1GX8pFKcHNEFrz5aptiRvWJ1lWyg/view?usp=sharing",
+        "repo": "#",
+        "image": "img/secureUserLoginSs.png"
+      },
+      {
+        "title": "Library Management Project",
+        "description": "A library management system for managing books and users.",
+        "live": "#",
+        "repo": "https://github.com/Khushi25sharma/library-management-system",
+        "image": "img/libraryManagementImg.png"
+      },
+      {
+        "title": "Pikachu Frontend Project",
+        "description": "Frontend project themed around Pikachu with interactive elements.",
+        "live": "https://khushi25sharma.github.io/Pikachu-Frontend/",
+        "repo": "https://github.com/Khushi25sharma/Pikachu-Frontend",
+        "image": "img/Screenshot 2025-09-12 013651.png"
+      },
+      {
+        "title": "Flower Animation Project",
+        "description": "An animated flower project with interactive effects using JavaScript.",
+        "live": "https://khushi25sharma.github.io/Frontend-Floral-Animation/",
+        "repo": "https://github.com/Khushi25sharma/Frontend-Floral-Animation",
+        "image": "img/Screenshot 2025-09-12 013832.png"
+      }
+    ],
+    "education": [
+      {
+        "degree": "Bachelor of Technology in Artificial Intelligence and Machine Learning",
+        "institution": "Mahila Engineering College Ajmer",
+        "duration": "2021–2025"
+      },
+      {
+        "degree": "12th",
+        "institution": "L.P.S. Sr. Sec. School, Khimel",
+        "duration": "2019–2020"
+      },
+      {
+        "degree": "10th",
+        "institution": "St. Paul's Sr. Sec. School, Beawar",
+        "duration": "2017–2018"
+      }
+    ],
+    "certifications_courses": {
+      "courses_certifications": [
+        {
+          "title": "Artificial Intelligence Program",
+          "provider": "Techfest IIT Bombay in association with 1Stop",
+          "category": "Artificial Intelligence",
+          "duration": "10 Feb 2022 – 10 Apr 2022",
+          "year": "2022"
+        },
+        {
+          "title": "JavaScript: Security Essentials",
+          "provider": "LinkedIn Learning",
+          "category": "Web Development / Security",
+          "year": "2024"
+        },
+        {
+          "title": "Introduction to PostgreSQL",
+          "provider": "LinkedIn Learning",
+          "category": "Databases",
+          "year": "2024"
+        },
+        {
+          "title": "Integrating Generative AI into JavaScript Web Projects",
+          "provider": "LinkedIn Learning",
+          "category": "Generative AI / Web Development",
+          "year": "2024"
+        },
+        {
+          "title": "Machine Learning and AI: Advanced Decision Trees with SPSS",
+          "provider": "LinkedIn Learning",
+          "category": "Machine Learning",
+          "year": "2024"
+        },
+        {
+          "title": "JavaScript: Prototypes",
+          "provider": "LinkedIn Learning",
+          "category": "JavaScript",
+          "year": "2024"
+        },
+        {
+          "title": "Building Web APIs with ASP.NET Core in .NET",
+          "provider": "LinkedIn Learning",
+          "category": "API Development",
+          "year": "2024"
+        }
+      ],
+      "training_internship_certificates": [
+        {
+          "title": "Summer Internship – Skill Development & Industry Readiness",
+          "provider": "Mahila Engineering College, Ajmer",
+          "category": "Industry Readiness",
+          "duration": "10 Aug 2022 – 24 Aug 2022",
+          "year": "2022"
+        },
+        {
+          "title": "Big Data with Hadoop Internship",
+          "provider": "Azure Skynet Solutions Pvt. Ltd. (Cosmic Skills)",
+          "category": "Big Data & Cloud",
+          "duration": "15 Jun 2023 – 29 Jul 2023",
+          "year": "2023"
+        },
+        {
+          "title": "Data Analysis with Python, SQL & Power BI – Project Completion",
+          "provider": "Learn and Build",
+          "category": "Data Analytics & BI",
+          "duration": "Jun 2024 – Aug 2024",
+          "year": "2024"
+        }
+      ],
+      "hackathons_competitions": [
+        {
+          "title": "Hackoverflow – Resume Builder Project",
+          "provider": "Prometeo 2023 – IIT Jodhpur & NVIDIA with iStart",
+          "category": "Hackathon",
+          "year": "2023"
+        }
+      ]
+    }
+  }
+  
